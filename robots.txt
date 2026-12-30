@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giiovanilopes65-beep.github.io/sitemap.xml
